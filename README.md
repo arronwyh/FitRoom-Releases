@@ -20,3 +20,9 @@
 FitRoom 为闭源研究体验发行包，不分发应用源代码、私有签名材料、引擎环境、模型权重或真实人物资料。合成素材来源及第三方许可、MakeHuman/MPFB CC0 基础数据、FLUX.2-klein-4B Apache-2.0、WebView2 与 Nuitka 运行时许可在 `FitRoom-App.zip` 内的 `NOTICE.txt` 和对应许可文本中。模型和运行时从各自官方来源单独取得、遵守相应许可；没有第三方产品背书。
 
 English: Research preview only. The sole live case is the locked synthetic Violet51 / seed 511 mannequin and plain T-shirt. No real-person upload, arbitrary input, sizing or physical fit claims. Follow the bilingual Guide and acquire the pinned official local runtimes and model files separately. Use a shallow install path such as `D:\FitRoom` to avoid Windows legacy path limits. The tested Windows/NVIDIA environment and integrity/privacy limitations are stated above. Detached release validation is not Authenticode. Optional signed update checks are off by default.
+
+## 便捷安装包 / Convenient installer
+
+推荐下载 [FitRoom 0.1.0 安装助手（ZIP LZMA）](preview/0.1.0/FitRoom-0.1.0-Setup-With-Acquisition-lzma.zip)。请用支持 ZIP LZMA 的解压工具（如 7-Zip 或 WinRAR）解压其中五个文件到同一短路径目录，核对签名清单与 SHA256，再运行唯一安装助手 EXE `FitRoom-0.1.0-Setup-With-Acquisition.exe`。不要将 ZIP 当作 EXE；Windows 内置解压工具不保证支持 ZIP LZMA。原始 EXE 和四个独立签名/说明文件均完整保留在压缩包，EXE SHA256：`4c691c3f0ce73eda63b656d70f4c29073fc7d90514cfdd17df293e300bf2368c`。ZIP SHA256：`b8389ff7fbc4f601a8aa437218da98646985acf4fdf3418aa84f20c098cef5a8`。运行时与模型仍需按安装助手主动选择从官方来源下载或导入，非完整离线大模型安装器；普通中国网络完整传输尚未验证。签名清单为独立发布完整性验证，非 Windows Authenticode。原 `channel/latest/` 十个已签发文件不变。
+
+Recommended: download the [convenient installer archive](preview/0.1.0/FitRoom-0.1.0-Setup-With-Acquisition-lzma.zip), extract all five files with an archive utility supporting ZIP LZMA (e.g., 7-Zip or WinRAR), verify the signed supplement and its SHA256, then run the single installer EXE. The helper offers user-initiated official runtime/model acquisition or offline import. It is not a bundled offline model and is not Authenticode signed. The original ten-file signed update feed remains unchanged.
